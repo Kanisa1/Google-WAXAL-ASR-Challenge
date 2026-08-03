@@ -1,0 +1,28 @@
+# Waxal ASR challenge - Python dependencies
+# NOTE: Install PyTorch and torchaudio using the official PyTorch selector
+# (https://pytorch.org/get-started/locally/) to pick the correct CUDA/CPU wheel
+# Example (CPU-only):
+#   pip install torch torchvision torchaudio --index-url https://download.pytorch.org/whl/cpu
+#
+# Then install the remaining packages below.
+
+numpy>=1.23
+transformers>=4.52.0
+datasets
+peft
+trl
+jiwer
+timm
+librosa
+soundfile
+accelerate
+bitsandbytes
+huggingface_hub
+torchaudio
+
+# Additional packages used by the notebook
+sentencepiece
+tokenizers
+safetensors
+
+# Optional: pin versions if you need reproducible installs
